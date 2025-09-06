@@ -1,26 +1,47 @@
 
-  # Banking Web App
 
-  This is a code bundle for Banking Web App. The original project is available at https://www.figma.com/design/eMaXERa0an5A0EvhaALGrI/Banking-Web-App.
+# Banking Web App
 
-  ## Running the code
+An advanced banking platform built with React and Vite, featuring role-based dashboards and professional UI. [Figma design reference](https://www.figma.com/design/eMaXERa0an5A0EvhaALGrI/Banking-Web-App).
 
-  Run `npm i` to install the dependencies.
+## 🚀 Features
+- Role-based navigation and dashboards (Admin, Teller, Customer)
+- Color-coded sidebars for each role
+- Persistent authentication using localStorage
+- Demo accounts for easy testing
+- Professional UI with badges and role-based styling
+- Secure, restricted access per user type
 
-  Run `npm run dev` to start the development server.
-  
+## 🛠 Tech Stack
+- React 18
+- Vite
+- Tailwind CSS
+- Radix UI, Lucide, Recharts, and more
 
+## 🏁 Getting Started
+1. **Install dependencies:**
+  ```bash
+  npm install
+  ```
+2. **Start development server:**
+  ```bash
+  npm run dev
+  ```
+3. **Open your browser:** Visit the local URL shown in the terminal (usually http://localhost:5173).
 
-  Key Implementation Details:
-Different sidebar navigation for each role with appropriate color coding
-Role-specific functionality restrictions as per your guidelines
-Persistent authentication state using localStorage
-Demo accounts with preset credentials for easy testing
-Professional UI with role-based styling and badges
+## 👤 Demo Accounts
+- **Admin:** `admin@securebank.com` / `admin123`
+- **Teller:** `jane.smith@securebank.com` / `teller123`
+- **Customer:** `john.doe@example.com` / `customer123`
 
-You can test the system using these demo accounts:
-Admin: admin@securebank.com / admin123
-Teller: jane.smith@securebank.com / teller123  
-Customer: john.doe@example.com / customer123
+## 📂 Project Structure
+- `src/components/` - UI and role-based components
+- `src/styles/` - Global styles
+- `src/dashboards/` - Dashboard views for each role
+- `src/auth/` - Authentication views
 
-The application provides a complete banking experience with proper role separation, ensuring each user type can only access features appropriate to their role level.
+## 🤝 Contributing
+Pull requests and suggestions are welcome! Please open an issue for major changes.
+
+## 📄 License
+This project is for educational/demo purposes. See LICENSE for details.
